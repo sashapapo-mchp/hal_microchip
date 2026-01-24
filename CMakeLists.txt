@@ -5,6 +5,7 @@
 
 add_subdirectory(packs)
 zephyr_include_directories(include)
+add_subdirectory(include/security)
 
 add_subdirectory_ifdef(CONFIG_HAS_MEC_HAL mec)
 add_subdirectory_ifdef(CONFIG_HAS_MPFS_HAL mpfs)
